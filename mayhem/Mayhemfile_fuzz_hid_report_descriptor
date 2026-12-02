@@ -1,0 +1,11 @@
+project: savantenvs/mixxx
+target: fuzz_hid_report_descriptor
+
+cmds:
+  - cmd: /mayhem/fuzz_hid_report_descriptor
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_hid_report_descriptor/testsuite
