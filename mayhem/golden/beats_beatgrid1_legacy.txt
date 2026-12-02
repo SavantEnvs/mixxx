@@ -1,0 +1,2 @@
+BeatGrid-1.0 parsed=1 out=BeatGrid-2.0 constant=1 first=128.0
+next(first+1000)=2774.0 nth4=8066.0 beats_in_10s=167 bpm_10s=1000.000

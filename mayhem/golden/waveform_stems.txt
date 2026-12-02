@@ -1,0 +1,9 @@
+size=32 ratio=100.0 completion=32
+ 0: low=0 mid=123 high=0 all=0
+ 1: low=37 mid=86 high=37 all=37
+ 2: low=74 mid=49 high=74 all=74
+ 3: low=111 mid=12 high=111 all=111
+ 4: low=148 mid=231 high=148 all=148
+ 5: low=185 mid=194 high=185 all=185
+ 6: low=222 mid=157 high=222 all=222
+ 7: low=3 mid=120 high=3 all=3

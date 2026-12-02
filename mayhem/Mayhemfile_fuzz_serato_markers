@@ -1,0 +1,13 @@
+project: savantenvs/mixxx
+target: fuzz_serato_markers
+
+cmds:
+  - cmd: /mayhem/fuzz_serato_markers
+    libfuzzer: true
+    # Two upstream Markers2 seeds (mp3_markers2_*) are 93143 bytes; Mayhem's 8192-byte default would truncate them.
+    max_length: 131072
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_serato_markers/testsuite

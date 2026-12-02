@@ -1,0 +1,16 @@
+markers2 ok=1 bpmlock=0 color=yes roundtrip=1
+cues=14
+ cue type=1 hotcue=0 start=0.000 end=none color=0
+ cue type=1 hotcue=1 start=0.000 end=none color=0
+ cue type=1 hotcue=2 start=0.000 end=none color=0
+ cue type=1 hotcue=3 start=0.000 end=none color=0
+ cue type=1 hotcue=4 start=0.000 end=none color=0
+ cue type=4 hotcue=0 start=0.000 end=0.000 color=none
+ cue type=4 hotcue=1 start=0.000 end=0.000 color=none
+ cue type=4 hotcue=2 start=0.000 end=0.000 color=none
+ cue type=4 hotcue=3 start=0.000 end=0.000 color=none
+ cue type=4 hotcue=4 start=0.000 end=0.000 color=none
+ cue type=4 hotcue=5 start=0.000 end=0.000 color=none
+ cue type=4 hotcue=6 start=0.000 end=0.000 color=none
+ cue type=4 hotcue=7 start=0.000 end=0.000 color=none
+ cue type=4 hotcue=8 start=0.000 end=0.000 color=none
