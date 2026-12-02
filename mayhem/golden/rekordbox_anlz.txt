@@ -1,0 +1,8 @@
+len_header=28 len_file=130 sections=2
+section fourcc=1347507290 len_tag=56
+ beat 1 12800 20
+ beat 2 12800 520
+ beat 3 12800 1020
+ beat 4 12800 1520
+section fourcc=1347441736 len_tag=46
+ path_bytes=28

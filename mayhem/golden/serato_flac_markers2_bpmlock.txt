@@ -1,0 +1,2 @@
+markers2 ok=1 bpmlock=1 color=yes roundtrip=1
+cues=0

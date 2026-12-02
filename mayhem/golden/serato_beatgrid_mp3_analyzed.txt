@@ -1,0 +1,3 @@
+beatgrid ok=1 roundtrip=1 nonterminal=0
+terminal pos=0.3050 bpm=115.000
+import first=13450.0 const=1 bpm=115.000 beats60s=115

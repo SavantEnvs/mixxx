@@ -1,0 +1,11 @@
+project: savantenvs/mixxx
+target: fuzz_rekordbox_anlz
+
+cmds:
+  - cmd: /mayhem/fuzz_rekordbox_anlz
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_rekordbox_anlz/testsuite

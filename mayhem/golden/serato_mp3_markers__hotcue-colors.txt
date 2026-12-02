@@ -1,0 +1,7 @@
+markers ok=1 color=yes roundtrip=1
+cues=5
+ cue type=1 hotcue=0 start=0.000 end=none color=c02626
+ cue type=1 hotcue=1 start=0.000 end=none color=f8821a
+ cue type=1 hotcue=2 start=0.000 end=none color=173ba2
+ cue type=1 hotcue=3 start=0.000 end=none color=fac313
+ cue type=1 hotcue=4 start=0.000 end=none color=1fad26

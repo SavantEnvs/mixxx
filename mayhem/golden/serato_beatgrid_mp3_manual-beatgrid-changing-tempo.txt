@@ -1,0 +1,10 @@
+beatgrid ok=1 roundtrip=1 nonterminal=7
+ marker pos=0.0710 beats=32
+ marker pos=16.4697 beats=40
+ marker pos=36.8918 beats=396
+ marker pos=239.9804 beats=8
+ marker pos=244.0957 beats=112
+ marker pos=301.6603 beats=96
+ marker pos=350.9273 beats=144
+terminal pos=424.7025 bpm=116.996
+import first=3132.0 const=0 bpm=116.990 beats60s=118
